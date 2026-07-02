@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atendimento — Distrito 031</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">DISTRITO <span>031</span></a>
+    <nav class="menu"><a href="index.html">LOOKS</a><a href="checkout.html">CHECKOUT</a><a href="admin.html">ADM</a></nav>
+    <div class="actions"><a class="icon" href="index.html">←</a></div>
+  </header>
+  <main class="page">
+    <h1>Atendimento</h1>
+    <div class="grid-2">
+      <section class="panel">
+        <h2>Fale com a loja</h2>
+        <p class="notice">Use para dúvida sobre tamanho, entrega em BH, troca, reserva ou pedido.</p>
+        <div id="supportResult"></div>
+        <form id="supportForm">
+          <div class="field"><label>Nome</label><input id="sName" required /></div>
+          <div class="field"><label>E-mail ou WhatsApp</label><input id="sContact" required /></div>
+          <div class="field"><label>Assunto</label><select id="sSubject"><option>Dúvida sobre produto</option><option>Acompanhar pedido</option><option>Troca ou devolução</option><option>Lista VIP</option><option>Outro</option></select></div>
+          <div class="field"><label>Mensagem</label><textarea id="sMessage" required></textarea></div>
+          <button class="primary full" type="submit">Enviar mensagem →</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>Ajuda rápida</h2>
+        <div class="notice"><b>Comprar look completo</b><br>Na home, clique em “Comprar look completo” no look escolhido.</div>
+        <div class="notice"><b>Comprar só uma peça</b><br>Clique no card da peça ou no carrinho pequeno embaixo.</div>
+        <div class="notice"><b>Entrega</b><br>O site está preparado para BH e região, retirada ou envio.</div>
+        <div class="notice"><b>Pagamento real</b><br>Na produção conecta Mercado Pago ou Pagar.me.</div>
+      </section>
+    </div>
+  </main>
+  <script src="assets/js/support.js"></script>
+</body>
+</html>

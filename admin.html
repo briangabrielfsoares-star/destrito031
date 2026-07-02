@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ADM — Distrito 031</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html" class="brand">DISTRITO <span>031</span></a>
+  <nav class="menu"><a href="index.html">SITE</a><a href="checkout.html">CHECKOUT</a><a href="atendimento.html">ATENDIMENTO</a></nav>
+  <div class="actions"><a class="icon" href="index.html">←</a></div>
+</header>
+<main class="page">
+  <h1>Painel ADM</h1>
+  <p class="notice">MVP local: cadastre looks, produtos, partes da roupa e hotspots usando localStorage. Para loja real, depois ligamos banco, login e pagamento oficial.</p>
+  <div class="admin-bar">
+    <button data-tab="looks" class="active">Looks</button>
+    <button data-tab="products">Produtos</button>
+    <button data-tab="orders">Pedidos</button>
+    <button data-tab="support">Atendimento</button>
+  </div>
+
+  <section id="tab-looks" class="admin-section active">
+    <div class="grid-2">
+      <div class="panel">
+        <h2>Editar look</h2>
+        <div class="field"><label>Selecionar look existente</label><select id="lookSelect"></select></div>
+        <div class="field"><label>Ou digite o nome para criar/renomear</label><input id="lookTitle" placeholder="Ex: Verde Asfalto" /></div>
+        <div class="field"><label>Descrição</label><input id="lookSubtitle" placeholder="Descrição curta do look" /></div>
+        <div class="field"><label>Imagem principal do look</label><input id="lookImage" placeholder="assets/images/seu-look.jpg" /></div>
+        <div class="field"><label>Cor destaque</label><input id="lookAccent" type="color" /></div>
+        <div class="field"><label>Posição da imagem</label><input id="lookImagePosition" placeholder="center center" /></div>
+        <div class="field"><label>Parte da roupa para posicionar</label><select id="hotProduct"></select></div>
+        <p class="tiny">Clique na imagem ao lado para posicionar o hotspot da parte escolhida.</p>
+        <button id="saveLook" class="primary full" type="button">Salvar look</button>
+        <button id="newLook" class="btn full" type="button" style="margin-top:10px">Criar novo look</button>
+        <button id="resetData" class="btn full" type="button" style="margin-top:10px">Resetar para padrão</button>
+      </div>
+      <div class="panel">
+        <h2>Hotspots</h2>
+        <div id="hotspotEditor" class="hotspot-editor"></div>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:22px">
+      <h2>Looks cadastrados</h2>
+      <div id="looksList" class="admin-list"></div>
+    </div>
+  </section>
+
+  <section id="tab-products" class="admin-section">
+    <div class="grid-2">
+      <div class="panel">
+        <h2>Editar produto / parte da roupa</h2>
+        <div class="field"><label>Selecionar produto</label><select id="productSelect"></select></div>
+        <div class="field"><label>Nome da peça</label><input id="productName" placeholder="Ex: Calça Cargo Preta" /></div>
+        <div class="field"><label>Parte da roupa</label><input id="productPart" placeholder="Ex: Calça, Blusa, Tênis, Boné, Bolsa" /></div>
+        <div class="field"><label>Categoria do catálogo</label>
+          <select id="productCategory">
+            <option value="camisetas">Camisetas / Camisas</option>
+            <option value="calcas">Calças / Bermudas</option>
+            <option value="moletons">Moletons / Blusas</option>
+            <option value="calcados">Tênis / Calçados</option>
+            <option value="bones">Bonés</option>
+            <option value="acessorios">Acessórios</option>
+          </select>
+        </div>
+        <div class="field"><label>Preço</label><input id="productPrice" type="number" step="0.01" /></div>
+        <div class="field"><label>Imagem da peça</label><input id="productImage" placeholder="assets/images/produto.jpg" /></div>
+        <div class="field"><label>Tamanhos</label><input id="productSizes" placeholder="P, M, G, GG" /></div>
+        <div class="field"><label>Modelo 3D GLB opcional</label><input id="productModel" placeholder="assets/models/produto.glb" /></div>
+        <button id="saveProduct" class="primary full" type="button">Salvar produto</button>
+        <button id="newProduct" class="btn full" type="button" style="margin-top:10px">Adicionar nova peça neste look</button>
+        <button id="deleteProduct" class="btn danger full" type="button" style="margin-top:10px">Apagar peça selecionada</button>
+      </div>
+      <div class="panel"><h2>Produtos cadastrados</h2><div id="productsList" class="admin-list"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-orders" class="admin-section"><div class="panel"><h2>Pedidos</h2><div id="ordersList" class="admin-list"></div></div></section>
+  <section id="tab-support" class="admin-section"><div class="panel"><h2>Mensagens</h2><div id="supportList" class="admin-list"></div></div></section>
+</main>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

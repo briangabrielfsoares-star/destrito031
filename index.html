@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Distrito 031 — Shop The Look</title>
+  <meta name="description" content="Distrito 031: looks streetwear com hotspots clicáveis, carrinho e compra do look completo." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a href="index.html" class="brand" aria-label="Distrito 031">DISTRITO <span>031</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#look-green">DROP ATUAL</a>
+      <a href="#looks">LOOKS</a>
+      <a href="#catalogo">CATÁLOGO</a>
+      <a href="#camisetas">CAMISETAS</a>
+      <a href="#calcas">CALÇAS</a>
+      <a href="#acessorios">ACESSÓRIOS</a>
+    </nav>
+    <div class="actions">
+      <button class="icon" type="button" aria-label="Buscar">⌕</button>
+      <a class="icon" href="admin.html" aria-label="Painel administrativo">♙</a>
+      <button class="cart-button" type="button" data-open-cart aria-label="Abrir carrinho">🛍 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main id="looks" class="look-feed" aria-live="polite"></main>
+
+  <section class="catalog" id="catalogo">
+    <div class="catalog-head">
+      <span>CATÁLOGO</span>
+      <h2>Peças por categoria</h2>
+      <p>As peças abaixo vêm dos looks cadastrados no ADM. Se cadastrar uma nova roupa e escolher a categoria, ela aparece aqui.</p>
+    </div>
+    <div class="catalog-tabs" aria-label="Categorias">
+      <a href="#camisetas">Camisetas</a>
+      <a href="#calcas">Calças/Bermudas</a>
+      <a href="#moletons">Moletons</a>
+      <a href="#calcados">Tênis</a>
+      <a href="#acessorios">Acessórios</a>
+    </div>
+    <div id="catalogSections"></div>
+  </section>
+
+  <section class="benefits" aria-label="Benefícios da loja">
+    <div><span>🚚</span><b>FRETE GRÁTIS</b><small>acima de R$ 299</small></div>
+    <div><span>💳</span><b>ATÉ 6X SEM JUROS</b><small>checkout preparado</small></div>
+    <div><span>↻</span><b>TROCA FÁCIL</b><small>até 7 dias</small></div>
+    <div><span>⚡</span><b>ENTREGA RÁPIDA</b><small>BH e região</small></div>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <a class="brand footer-brand" href="index.html">DISTRITO <span>031</span></a>
+      <p>Streetwear selecionado em BH. Looks completos, drops limitados e compra direta por item.</p>
+    </div>
+    <div>
+      <h3>Institucional</h3>
+      <a href="#">Sobre nós</a>
+      <a href="#">Política de troca</a>
+      <a href="#">Privacidade</a>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <a href="atendimento.html">Central de ajuda</a>
+      <a href="atendimento.html">WhatsApp</a>
+      <a href="checkout.html">Acompanhar pedido</a>
+    </div>
+    <div>
+      <h3>Lista VIP</h3>
+      <form id="vipForm" class="vip-form">
+        <input id="vipEmail" type="email" placeholder="Seu e-mail" required />
+        <button type="submit">→</button>
+      </form>
+      <p id="vipMsg" class="micro"></p>
+    </div>
+  </footer>
+
+  <div class="screen-fade" id="screenFade"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-label="Carrinho" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Carrinho</h2>
+      <button type="button" class="close" data-close-cart>×</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div class="total-line"><span>Total</span><b id="cartTotal">R$ 0,00</b></div>
+      <a href="checkout.html" class="primary full">Finalizar compra</a>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop" data-close-cart></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

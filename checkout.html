@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout — Distrito 031</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">DISTRITO <span>031</span></a>
+    <nav class="menu"><a href="index.html">LOOKS</a><a href="atendimento.html">ATENDIMENTO</a><a href="admin.html">ADM</a></nav>
+    <div class="actions"><a class="icon" href="index.html">←</a></div>
+  </header>
+  <main class="page">
+    <h1>Checkout</h1>
+    <div id="checkoutSuccess"></div>
+    <div class="checkout-layout">
+      <form id="checkoutForm" class="panel">
+        <h2>Entrega</h2>
+        <div class="grid-2">
+          <div class="field"><label>Nome completo</label><input id="name" required placeholder="Seu nome" /></div>
+          <div class="field"><label>WhatsApp</label><input id="phone" required placeholder="(31) 99999-9999" /></div>
+        </div>
+        <div class="field"><label>E-mail</label><input id="email" type="email" required placeholder="voce@email.com" /></div>
+        <div class="grid-2">
+          <div class="field"><label>CEP</label><input id="cep" required placeholder="30130-000" /></div>
+          <div class="field"><label>Número</label><input id="number" required placeholder="123" /></div>
+        </div>
+        <div class="field"><label>Endereço</label><input id="address" required placeholder="Rua, bairro, cidade" /></div>
+        <h2>Pagamento</h2>
+        <div class="field"><label>Forma</label><select id="payment"><option>Pix</option><option>Cartão</option><option>Combinar pelo WhatsApp</option></select></div>
+        <div class="notice">Modo demo: o pedido vai aparecer no ADM. Para cobrar de verdade, depois conecta Mercado Pago/Pagar.me.</div>
+        <button class="primary full" type="submit">Finalizar pedido demo →</button>
+      </form>
+      <aside class="panel">
+        <h2>Resumo</h2>
+        <div id="checkoutItems"></div>
+        <div class="total-line" style="margin-top:18px"><span>Total</span><b id="checkoutTotal">R$ 0,00</b></div>
+      </aside>
+    </div>
+  </main>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>
